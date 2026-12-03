@@ -1,0 +1,9 @@
+Both runs: 8063 rows, 83 groups; identical group keys, header, run indices and positive timings verified.
+('kem', 'RSA-OAEP-7680', 'keygen', 0) laptop (20699.5312, 19970.949275) codespace (8106.6955035, 4182.0303755) ratio 0.3916366716314812
+('kem', 'X25519', 'decapsulate', 0) laptop (0.1335, 0.001875) codespace (0.0397075, 0.011005) ratio 0.2974344569288389
+('kem', 'ML-KEM-768', 'encapsulate', 0) laptop (0.17165, 0.00205) codespace (0.0223975, 0.00012875) ratio 0.1304835420914652
+('signature', 'RSA-PSS-7680', 'sign', 0) laptop (58.8193, 38.504325) codespace (41.4743145, 1.27582575) ratio 0.705114044199778
+('signature', 'Ed25519', 'sign', 0) laptop (0.0977, 0.0038) codespace (0.03711, 0.00019875) ratio 0.37983623336745137
+('signature', 'ML-DSA-65', 'sign', 0) laptop (1.67955, 1.63185) codespace (0.6240045, 0.54978075) ratio 0.37153076716977756
+('aead', 'AES-128-GCM', 'encrypt', 1048576) laptop (0.48585, 0.055625) codespace (0.0991575, 0.013723) ratio 0.20409076875578883
+('aead', 'ChaCha20-Poly1305', 'encrypt', 1048576) laptop (1.2434, 0.212325) codespace (0.3249345, 0.01144675) ratio 0.26132740871803123
